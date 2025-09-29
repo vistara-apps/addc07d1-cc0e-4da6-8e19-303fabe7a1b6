@@ -3,8 +3,8 @@ import './globals.css'
 import { ThemeProvider } from './components/ThemeProvider'
 
 export const metadata: Metadata = {
-  title: 'Base Mini App',
-  description: 'Built with Zara',
+  title: 'Chronosync AI - Intelligent Meeting Scheduler',
+  description: 'Your intelligent meeting scheduler that prevents conflicts and prepares you for every conversation. Manage availability, resolve conflicts, and get AI-powered meeting briefings.',
 }
 
 export default function RootLayout({
